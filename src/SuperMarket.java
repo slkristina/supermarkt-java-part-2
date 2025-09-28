@@ -1,16 +1,14 @@
+import java.util.List;
+
 public class SuperMarket {
-    public Product bread;
-    public Product fruit;
-    public Product toiletPaper;
-    public Product cheese;
+   List<Product> products;
+   String name;
 
+   public SuperMarket(List<Product> products, String name) {
+       this.name = name;
+       this.products = products;
+   }
 
-    public SuperMarket(Product bread, Product fruit, Product toiletPaper, Product cheese) {
-        this.bread = bread != null ? bread : new Product("bread", 0, 0);
-        this.fruit = fruit != null ? fruit : new Product("fruit", 0, 0);
-        this.toiletPaper = toiletPaper != null ? toiletPaper : new Product("toiletPaper", 0, 0);
-        this.cheese = cheese != null ? cheese : new Product("cheese", 0, 0);
-    }
 
     public void buyBread(int amount) {
         buyItem(amount, "bread");
